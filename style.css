@@ -1,0 +1,214 @@
+/* === Reset === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #0b0c10;
+  color: #ffffff;
+  line-height: 1.6;
+}
+/* Light Mode CSS */
+.light-mode {
+  background-color: #ffffff
+  color: #0000000;
+}
+
+/* === Navbar === */
+header {
+  background-color: #1f2833;
+  padding: 15px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  color: #66fcf1;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin-left: 25px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #c5c6c7;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+nav ul li a:hover {
+  color: #66fcf1;
+}
+
+/* === Home Section === */
+.home {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(180deg, #0b0c10 0%, #1f2833 100%);
+}
+
+.profile {
+  width: 310px;
+  height: 310px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top center;
+  border: 5px solid #66fcf1;
+  margin-bottom: 35px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.home h1 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+.home span {
+  color: #66fcf1;
+}
+
+.home h3 {
+  color: #c5c6c7;
+  font-weight: 400;
+  margin-bottom: 15px;
+}
+
+.home p {
+  color: #45a29e;
+  font-weight: 500;
+}
+
+/* === About Section === */
+.about {
+  padding: 60px 20px;
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+}
+
+.about h2 {
+  color: #66fcf1;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+}
+
+.about p {
+  color: #c5c6c7;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+/* === Projects Section === */
+.projects {
+  padding: 60px 20px;
+  background-color: #1f2833;
+  text-align: center;
+}
+
+.projects h2 {
+  color: #66fcf1;
+  margin-bottom: 30px;
+  font-size: 1.8rem;
+}
+
+.project-card {
+  background: #0b0c10;
+  border: 1px solid #45a29e;
+  border-radius: 15px;
+  padding: 25px;
+  margin: 20px auto;
+  width: 85%;
+  max-width: 700px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 20px rgba(102, 252, 241, 0.2);
+}
+
+.project-card h3 {
+  color: #66fcf1;
+  margin-bottom: 10px;
+}
+
+.project-card p {
+  color: #c5c6c7;
+  font-size: 0.95rem;
+}
+
+/* === Contact Section === */
+.contact {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.contact h2 {
+  color: #66fcf1;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+}
+
+.contact a {
+  color: #45a29e;
+  text-decoration: none;
+}
+
+.contact a:hover {
+  color: #66fcf1;
+}
+.light-mode {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+.light-mode header,
+.light-mode h1,
+.light-mode h2,
+.light-mode h3,
+.light-mode p {
+  color: #000000;
+}
+
+/* 🌞 Light Mode */
+body.light-mode {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+}
+
+body.light-mode h1,
+body.light-mode h2,
+body.light-mode h3,
+body.light-mode p,
+body.light-mode a {
+  color: #413434 !important;
+}
+
+/* === Footer === */
+footer {
+  background-color: #1f2833;
+  text-align: center;
+  padding: 15px;
+  color: #c5c6c7;
+  font-size: 0.9rem;
+}
